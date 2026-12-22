@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.tikabbo.moneybag",
+        "sha256_cert_fingerprints": ["0D:61:D0:CC:DB:9F:78:2B:FE:15:80:D0:D5:A5:61:14:1E:CC:A4:16:49:FB:47:BD:54:A3:50:C6:75:10:C5:84"]
+      }
+    }]
 
